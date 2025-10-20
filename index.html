@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" type="text/css" href="spaceship.css" />     
+    </head>
+    <div class="container">
+        <canvas id="canvas" width=1017 height=898></canvas>
+    </div>
+    <label for="rows">rule</label>
+    <input type="text" id="rule" name="rule" size="148" readonly="readonly">
+    <br>
+    <label for="rows">seed</label>
+    <input type="text" id="seed" name="seed" size="148" readonly="readonly">
+    <br>
+    <button onclick="seedAutomata();" style="margin-left: 42px" > new seed </button>
+    <button onclick="newFilter();"> new rule </button>
+    <button onclick="changeZeroColor();"> zero col </button>
+    <button onclick="changeOneColor();"> ones col </button>
+    <button onclick="download();"> save txt </button>
+    <br>
+    <script src="global.js"></script>
+    <script src="automata.js"></script>
+    <script src="download_file.js"></script>
+    <script src="plot.js"></script>
+    <script src="input.js"></script>
+    <script src="manager.js"></script>
+    <script src="main.js"></script>
+</html>
